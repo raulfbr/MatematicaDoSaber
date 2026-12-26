@@ -2,12 +2,21 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Matemática do Saber | Professor Raul Novak",
-  description: "Seu filho trava na hora de fazer a conta? Conheça o combo Matemática + Tabuada, com aulas gravadas do professor Raul Novak para fortalecer a base e praticar.",
-  robots: { index: false, follow: false },
-  icons: { icon: "/assets/falcao-novak-invertido.png", shortcut: "/assets/falcao-novak-invertido.png" },
+  title: "Matemática do Saber | Prof. Raul Novak",
+  description:
+    "Site oficial do Matemática do Saber com aulas gratuitas, listas em PDF com gabarito, Curso Base Forte e Mentoria Individual Online: https://matematicadosaber.com.br/",
+  alternates: {
+    canonical: "https://matematicadosaber.com.br/",
+  },
+  robots: { index: false, follow: true },
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pt-BR"><body>{children}</body></html>;
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="pt-BR">
+      <body>{children}</body>
+    </html>
+  );
 }
